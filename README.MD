@@ -231,13 +231,13 @@ All response methods will return data in the following format:
 
 ```json
 {
-    "code": 0,           // Status code
-    "msg": "ok",         // Internationalized message
-    "trace": {           // Debug information
-        "id": "",        // Trace ID
-        "desc": ""       // Error description (only shown in debug mode)
+    "code": 0,
+    "msg": "ok",
+    "trace": {
+        "id": "afeade2f5957-tcdtjo-gdmaj",
+        "desc": ""
     },
-    "data": "success"    // Business data
+    "data": {}
 }
 ```
 
